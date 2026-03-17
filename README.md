@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi 👋, I'm Navjot Kumar Singh
 
-<!--
-**Navjot-kr-Singh/Navjot-kr-Singh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Software Engineer | DevOps Enthusiast  
+💻 Focused on DSA, Web Development & Cloud  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+- 🔭 Currently working on DevOps & Full Stack Projects  
+- 🌱 Learning: AWS, CI/CD, System Design  
+- 🎯 Goal: Crack top tech internships  
+- ⚡ Fun fact: I love solving DSA problems daily  
+
+---
+
+## 🚀 Tech Stack
+- 💻 Languages: C++, Java, JavaScript  
+- 🌐 Web: HTML, CSS, Bootstrap  
+- ⚙️ DevOps: Docker, GitHub Actions, AWS  
+- 🛢️ Database: MySQL  
+
+---
+
+## 📌 Projects
+### 🔹 DevOps CI/CD Pipeline
+Automated deployment using Docker, GitHub Actions & AWS EC2  
+
+### 🔹 DevConn
+A platform for developers to connect and collaborate  
+
+---
+
+## 📊 GitHub Stats
+![Navjot's GitHub stats](https://github-readme-stats.vercel.app/api?username=Navjot-kr-Singh&show_icons=true)
+
+---
+
+## 🔥 Streak
+![GitHub Streak](https://streak-stats.demolab.com?user=Navjot-kr-Singh)
+
+---
+
+## 🌐 Connect with me
+- LinkedIn: (add link)
+- Email: (add email)
