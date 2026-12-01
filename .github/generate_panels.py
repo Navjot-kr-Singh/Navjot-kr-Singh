@@ -138,9 +138,9 @@ def hero():
     text = f"""
   <rect x="24" y="64" width="560" height="236" rx="14" fill="{BG}" opacity=".55"/>
   <g transform="translate(44,92)">
-    <rect width="186" height="26" rx="13" fill="{GR}" fill-opacity=".12" stroke="{GR}" stroke-opacity=".6"/>
-    <circle cx="16" cy="13" r="4" fill="{GR}" class="pulse"/>
-    <text x="28" y="17.5" class="mono" style="font-size:11.5px" fill="{GR}">open to SDE roles · 2026</text>
+    <rect width="222" height="28" rx="14" fill="{GR}" fill-opacity=".12" stroke="{GR}" stroke-opacity=".6"/>
+    <circle cx="18" cy="14" r="4" fill="{GR}" class="pulse"/>
+    <text x="121" y="18.5" text-anchor="middle" textLength="178" lengthAdjust="spacingAndGlyphs" class="mono" style="font-size:12px" fill="{GR}">open to SDE roles · 2026</text>
   </g>
   <text x="44" y="167" style="font-size:50px;font-weight:800;letter-spacing:-1px" fill="url(#brand)">Navjot Kumar Singh</text>
   <text x="44" y="194" style="font-size:16px;font-weight:500" class="mu">Software Engineer · Founding Engineer @ <tspan fill="{TX}" font-weight="700">OLTA Cabs</tspan> · SDE @ <tspan fill="{TX}" font-weight="700">Vocallabs AI</tspan></text>
