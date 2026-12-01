@@ -447,7 +447,7 @@ def footer():
         svg(H, f'<g clip-path="url(#r)">{"".join(els)}</g>', "\n    ".join(css)).split("<defs>", 1)[1]
 
 
-for name, fn in [("hero", hero), ("galaxy", galaxy), ("arch", arch), ("projects", projects),
+for name, fn in [("hero-v2", hero), ("galaxy", galaxy), ("arch", arch), ("projects", projects),
                  ("impact", impact), ("timeline", timeline), ("footer", footer)]:
     with open(os.path.join(OUT, f"{name}.svg"), "w", encoding="utf-8") as f:
         f.write(fn())

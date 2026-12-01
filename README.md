@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Navjot Kumar Singh — Software Engineer"/>
+<img src="./assets/hero-v2.svg" width="100%" alt="Navjot Kumar Singh — Software Engineer"/>
 
 <a href="https://www.linkedin.com/in/contactnavjot"><img src="https://img.shields.io/badge/LinkedIn-contactnavjot-22d3ee?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1222" alt="LinkedIn"/></a>
 <a href="mailto:navjotkumarsingh14@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hi-a855f7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1222" alt="Email"/></a>
